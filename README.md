@@ -1,0 +1,50 @@
+# Go Gotchas
+
+A short, hands-on course covering subtle Go bugs and how to avoid them.
+
+## Map of Common Go Gotchas
+
+```mermaid
+flowchart TD
+    G["Go Gotchas"] --> S["Slices & Memory"]
+    G --> C["Concurrency"]
+    G --> T["Types & Interfaces"]
+    G --> L["Loops & Defer"]
+    G --> M["Maps & Pointers"]
+
+    S --> S1["Append Aliasing"]
+    S --> S2["Sub-slice Memory Leak"]
+
+    C --> C1["Goroutine Leaks"]
+    C --> C2["Data Races"]
+    C --> C3["Channel Deadlocks"]
+
+    T --> T1["Typed-nil Interface != nil"]
+    T --> T2["Value vs Pointer Receiver"]
+
+    L --> L1["Defer in Loops"]
+    L --> L2["Defer Arg Evaluation"]
+
+    M --> M1["Nil Map Write Panic"]
+    M --> M2["Non-addressable Map Values"]
+```
+
+## Lessons
+
+| # | Topic | Status |
+|---|-------|--------|
+| 01 | [Append Aliasing](01-append-aliasing/Readme.md) | Ready |
+
+## How to Use
+
+Each lesson contains:
+- `Readme.md` — concise explanation and common pitfalls
+- `exercise/` — buggy code + failing test
+- `solution/` — fixed code + passing test
+
+Run a lesson's tests:
+
+```bash
+go test -v ./01-append-aliasing/exercise
+go test -v ./01-append-aliasing/solution
+```
