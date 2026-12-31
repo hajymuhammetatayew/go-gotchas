@@ -39,6 +39,7 @@ flowchart TD
 | 04 | [Data Races](04-data-races/Readme.md) | Ready |
 | 05 | [Channel Deadlocks](05-channel-deadlocks/Readme.md) | Ready |
 | 06 | [Typed-nil Interface != nil](06-typed-nil-interface/Readme.md) | Ready |
+| 07 | [Value vs Pointer Receiver](07-value-vs-pointer-receiver/Readme.md) | Ready |
 
 ## How to Use
 
