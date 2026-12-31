@@ -37,6 +37,7 @@ flowchart TD
 | 02 | [Sub-slice Memory Leak](02-sub-slice-memory-leak/Readme.md) | Ready |
 | 03 | [Goroutine Leaks](03-goroutine-leaks/Readme.md) | Ready |
 | 04 | [Data Races](04-data-races/Readme.md) | Ready |
+| 05 | [Channel Deadlocks](05-channel-deadlocks/Readme.md) | Ready |
 
 ## How to Use
 
