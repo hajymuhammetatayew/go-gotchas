@@ -38,6 +38,7 @@ flowchart TD
 | 03 | [Goroutine Leaks](03-goroutine-leaks/Readme.md) | Ready |
 | 04 | [Data Races](04-data-races/Readme.md) | Ready |
 | 05 | [Channel Deadlocks](05-channel-deadlocks/Readme.md) | Ready |
+| 06 | [Typed-nil Interface != nil](06-typed-nil-interface/Readme.md) | Ready |
 
 ## How to Use
 
