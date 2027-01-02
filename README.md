@@ -40,6 +40,7 @@ flowchart TD
 | 05 | [Channel Deadlocks](05-channel-deadlocks/Readme.md) | Ready |
 | 06 | [Typed-nil Interface != nil](06-typed-nil-interface/Readme.md) | Ready |
 | 07 | [Value vs Pointer Receiver](07-value-vs-pointer-receiver/Readme.md) | Ready |
+| 08 | [Defer in Loops](08-defer-in-loops/Readme.md) | Ready |
 
 ## How to Use
 
